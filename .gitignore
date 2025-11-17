@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ========================================
+# EXCLUDE SOLUTIONS (Students get starter code only)
+# ========================================
+
+# Exclude all solution folders
+**/solution/
+exercises/*/solution/
+
+# Exclude teacher notes (private for instructor)
+TEACHER_NOTES.md
